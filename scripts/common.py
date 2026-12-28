@@ -414,13 +414,13 @@ def render_readme(entries: list[dict]) -> str:
     ]
     for ctf in ctfs:
         rows = sorted(by_ctf[ctf], key=lambda e: (e["path"].lower(), e["name"]))
-        out.append(f"### {ctf}\n\n| Challenge | Path | Files | Description |\n|---|---|---|---|\n")
+        out.append(f"### {ctf}\n\n| Challenge | Files | Description |\n|---|---|---|\n")
         for e in rows:
             files_cell = ", ".join(
                 f"{os.path.basename(f)} ({fmt_size((CTFS / f).stat().st_size)})" for f in e["files"]
             )
             out.append(
-                f"| [{e['name']}](ctfs/{e['path']}) | `ctfs/{e['path']}` | {files_cell} | {e['description']} |\n"
+                f"| [{e['name']}](ctfs/{e['path']}) | {files_cell} | {e['description']} |\n"
             )
         out.append("\n")
     if out[-1] == "\n":
