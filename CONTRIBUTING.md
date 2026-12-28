@@ -74,7 +74,7 @@ Pre-existing upstream exceptions live in `scripts/duplicate-allowlist.json` and 
 
 ## Searchable web index
 
-`docs/index.html` is a static browser for `docs/catalog.json`. To publish it, enable GitHub Pages for the repository with GitHub Actions as the source, then run the **Deploy challenge browser** workflow.
+`docs/index.html` is a static browser for `docs/catalog.json`. The **Deploy challenge browser** workflow publishes `docs/` to the `gh-pages` branch, which GitHub Pages serves at <https://thuri10.github.io/MobileCTFs/>.
 
 ## Samples and safety
 
