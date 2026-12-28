@@ -1,3 +1,16 @@
+---
+ctf: "idktheCTF"
+year: "2026"
+category: "rev"
+challenge: "RYOIKI_TENKAI_MURY_K_SHO"
+platform: "android"
+author: null
+difficulty: null
+flag_format: null
+source_url: "https://github.com/sajjadium/ctf-archives/tree/fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd/ctfs/idktheCTF/2026/rev/RYOIKI_TENKAI_MURY_K_SHO"
+upstream_commit: "fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd"
+writeups: []
+---
 yuuu-chan
 
 Legend tells of a man who placed the entire world within a single meter around himself and called it a domain.

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/sajjadium/ctf-archives",
+  "branch": "main",
+  "commit": "fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd",
+  "synced_at": "2026-12-28T07:23:12Z",
+  "selection": {
+    "mobile_extensions": [
+      ".apk.xz",
+      ".apk",
+      ".apks",
+      ".apkm",
+      ".xapk",
+      ".ipa",
+      ".aab"
+    ],
+    "flat_event_dirs": [
+      "StarCTF/2019",
+      "TAMUctf/2019"
+    ],
+    "excluded_emulator_dumps": [
+      "UCTF/2023/forensic/Deleted_Message (keeps only the.apk)"
+    ]
+  }
+}

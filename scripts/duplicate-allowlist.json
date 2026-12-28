@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "description": "Known legitimate duplicate mobile artifacts in upstream archives. CI still fails on any new duplicate SHA-256 group.",
+  "groups": [
+    {
+      "sha256": "eb91f109379ec9255ac5460dfa069c5f2f4efc6b22d0046eade777163724524f",
+      "paths": [
+        "ctfs/SekaiCTF/2025/misc/Sekai_Bank_Transaction/SekaiBank.apk",
+        "ctfs/SekaiCTF/2025/rev/Sekai_Bank_Signature/SekaiBank.apk"
+      ],
+      "reason": "Both SekaiCTF 2025 challenges use the same vulnerable banking app binary."
+    },
+    {
+      "sha256": "fa41d46ef1665292a7285ae77828ebf9a799a062a38fb2b92d0df563e5b1564d",
+      "paths": [
+        "ctfs/GreyCatTheFlag/2022/rev/MemoryGame1/memory-game.apk",
+        "ctfs/GreyCatTheFlag/2022/rev/MemoryGame2/memory-game.apk"
+      ],
+      "reason": "MemoryGame1 and MemoryGame2 share the same APK in upstream."
+    },
+    {
+      "sha256": "c27810f6829081bd3c2cc5fd9c81e7520941995c3bd31322215ddcc1a70c4a76",
+      "paths": [
+        "ctfs/NovruzCTF/2026/rev/Analyze_Application/86cd33e4-de64-4fef-a2c9-e43b7872a576.apk",
+        "ctfs/squ1rrel/2025/rev/droid/droid.apk"
+      ],
+      "reason": "Upstream hosts the same droid APK under two event archives."
+    },
+    {
+      "sha256": "5b5af86fe291b458e364dadf15dc2cae58035ecd463724f8712a421ca830b23a",
+      "paths": [
+        "ctfs/HacktivityCon/2020/Butterfly/butterfly.apk",
+        "ctfs/HacktivityCon/2021/mobile/Butterfly/butterfly.apk"
+      ],
+      "reason": "HacktivityCon 2020 and 2021 archives contain the same Butterfly APK."
+    },
+    {
+      "sha256": "85f423239dee80cc2feed596c5ef97a978e57ed4557afb402b01919dd1cd8dab",
+      "paths": [
+        "ctfs/HacktivityCon/2020/Just_Not_Interesting/just_not_interesting.apk",
+        "ctfs/HacktivityCon/2021/mobile/Just_Not_Interesting/just_not_interesting.apk"
+      ],
+      "reason": "HacktivityCon 2020 and 2021 archives contain the same APK."
+    },
+    {
+      "sha256": "2278fdb35a0d91326aa9dae3a634cf8eb40248620b8c2e77426389211b20e818",
+      "paths": [
+        "ctfs/HacktivityCon/2020/Mobile_One/mobile_one.apk",
+        "ctfs/HacktivityCon/2021/mobile/Mobile_One/mobile_one.apk"
+      ],
+      "reason": "HacktivityCon 2020 and 2021 archives contain the same APK."
+    }
+  ]
+}

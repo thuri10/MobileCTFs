@@ -1,3 +1,16 @@
+---
+ctf: "24hCTF"
+year: "2024"
+category: "mobile"
+challenge: "HiveHex_Solitary_Timer"
+platform: "android"
+author: null
+difficulty: null
+flag_format: null
+source_url: "https://github.com/sajjadium/ctf-archives/tree/fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd/ctfs/24hCTF/2024/mobile/HiveHex_Solitary_Timer"
+upstream_commit: "fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd"
+writeups: []
+---
 Ch0ufleur
 
 Dans sa générosité incroyable, la prison t'a prêté un téléphone pendant ton temps en confinement pour mauvaise conduite. Le hic: la seule application disponible est un chronomètre pour compter le temps restant... Pas super intéressant.

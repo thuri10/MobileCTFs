@@ -1,3 +1,16 @@
+---
+ctf: "24hCTF"
+year: "2024"
+category: "mobile"
+challenge: "Ungoing_Cafeteria_Development"
+platform: "android"
+author: null
+difficulty: null
+flag_format: null
+source_url: "https://github.com/sajjadium/ctf-archives/tree/fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd/ctfs/24hCTF/2024/mobile/Ungoing_Cafeteria_Development"
+upstream_commit: "fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd"
+writeups: []
+---
 Ch0ufleur
 
 La cafétéria de la prison a entendu parlé des prouesses que vous avez faites pour l'application web des repas (ou que vous allez bientôt faire). Elle vous a donc confié la revue des pratiques de sécurité de sa nouvelle application mobile de commande de plats. Elle insiste que vous vous concentriez sur l'interface affichée, la partie administrative ne vous concerne pas. De toute façon, vous ne seriez pas capable d'y accéder, n'est-ce pas?

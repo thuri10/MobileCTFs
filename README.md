@@ -4,6 +4,8 @@ Android (and iOS) mobile CTF challenges collected from public CTF competitions.
 
 **121 CTFs · 284 challenges · 270 APK · 12 APK.XZ · 7 IPA · 1 AAB · 1 APKS**
 
+[Machine-readable catalog](catalog.json) · [Searchable index](https://thuri10.github.io/MobileCTFs/) · [Provenance & licensing](NOTICE.md) · [Contributing](CONTRIBUTING.md)
+
 ## Layout
 
 Challenges follow `<CTF>/<YEAR>[/<stage>]/<category>/<challenge>/` (e.g. `ctfs/BSidesSF/2023/rev/space-cowboy/`).

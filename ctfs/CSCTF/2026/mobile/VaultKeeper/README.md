@@ -1,3 +1,16 @@
+---
+ctf: "CSCTF"
+year: "2026"
+category: "mobile"
+challenge: "VaultKeeper"
+platform: "android"
+author: null
+difficulty: null
+flag_format: "CSCTF{...}"
+source_url: "https://github.com/sajjadium/ctf-archives/tree/fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd/ctfs/CSCTF/2026/mobile/VaultKeeper"
+upstream_commit: "fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd"
+writeups: []
+---
 Mobile
 Easy
 AUTHOR

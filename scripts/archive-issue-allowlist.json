@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "description": "Known upstream archive integrity issues that are preserved verbatim for fidelity. CI still fails on any new unreadable archive.",
+  "issues": [
+    {
+      "path": "ctfs/VishwaCTF/2021/rev/UselessApp/Useless_App.apk",
+      "sha256": "c88d88a78da87a733da73fb038877fa1ff2b226d2c5ab2f8bb57c568170ccb30",
+      "reason": "Upstream APK has a CRC failure in lib/armeabi-v7a/libflutter.so; preserved unchanged for archive fidelity."
+    }
+  ]
+}

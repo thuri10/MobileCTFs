@@ -1,3 +1,17 @@
+---
+ctf: "Cryovault"
+year: "2026"
+stage: "Quals"
+category: "mobile"
+challenge: "firnline"
+platform: "android"
+author: null
+difficulty: null
+flag_format: null
+source_url: "https://github.com/sajjadium/ctf-archives/tree/fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd/ctfs/Cryovault/2026/Quals/mobile/firnline"
+upstream_commit: "fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd"
+writeups: []
+---
 AJ
 
 Field technicians on the SHARD-24 traverse log ice-core custody in FIRNLINE, the Android app attached here. Open a station link at the address below and set it as the Station URL in the app's Settings; the custodian's release entry on your station is sealed. Thaw the vault.

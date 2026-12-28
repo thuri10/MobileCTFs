@@ -1,3 +1,16 @@
+---
+ctf: "TCP1P"
+year: "2023"
+category: "mobile"
+challenge: "Netsight"
+platform: "android"
+author: null
+difficulty: null
+flag_format: null
+source_url: "https://github.com/sajjadium/ctf-archives/tree/fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd/ctfs/TCP1P/2023/mobile/Netsight"
+upstream_commit: "fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd"
+writeups: []
+---
 "The view from the web is like a kaleidoscope, constantly changing and full of patterns waiting to be discovered." - Unknown
 
 The flag is located at /data/data/com.tcpip.netsight/files/flaggo.txt

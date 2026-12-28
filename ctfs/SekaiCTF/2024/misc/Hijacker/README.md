@@ -1,3 +1,16 @@
+---
+ctf: "SekaiCTF"
+year: "2024"
+category: "misc"
+challenge: "Hijacker"
+platform: "android"
+author: "Marc"
+difficulty: null
+flag_format: null
+source_url: "https://github.com/sajjadium/ctf-archives/tree/fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd/ctfs/SekaiCTF/2024/misc/Hijacker"
+upstream_commit: "fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd"
+writeups: []
+---
 Mobile
 
 I heard 4-digits pin is insecure, so I made a 6-digits pin system with custom keyboard to prevent keylogger for my android application.

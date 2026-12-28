@@ -1,3 +1,17 @@
+---
+ctf: "DiceCTF"
+year: "2024"
+stage: "Quals"
+category: "misc"
+challenge: "spellbound"
+platform: "android"
+author: null
+difficulty: null
+flag_format: null
+source_url: "https://github.com/sajjadium/ctf-archives/tree/fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd/ctfs/DiceCTF/2024/Quals/misc/spellbound"
+upstream_commit: "fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd"
+writeups: []
+---
 orion, hpmv
 
 (adj.) spell•bound (spel'bound') : held by or as if by a spell.

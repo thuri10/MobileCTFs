@@ -1,0 +1,12 @@
+*.apk binary
+*.apk.xz binary
+*.aab binary
+*.apks binary
+*.ipa binary
+*.xz binary
+*.gz binary
+*.odex binary
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.yml text eol=lf

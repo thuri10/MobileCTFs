@@ -1,3 +1,16 @@
+---
+ctf: "BYUCTF"
+year: "2024"
+category: "iot"
+challenge: "enr"
+platform: "android"
+author: "Legoclones"
+difficulty: null
+flag_format: "byuctf{enrvalue}"
+source_url: "https://github.com/sajjadium/ctf-archives/tree/fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd/ctfs/BYUCTF/2024/iot/enr"
+upstream_commit: "fe4362bb6d02a0af81bb40a9b2ab7d732f11f1cd"
+writeups: []
+---
 Rev Forensics Mobile Crypto
 
 I just moved into a new apartment that came prefurnished with a Vilo router. To set up the router, I downloaded Vilo's app from the App Store and connected to my router. However, I'm a naturally curious person so I wanted to see what data my app was sending the router, and figured out how to capture traffic going to the router. Unfortunately, it seems some messages are encrypted, so I'm hoping the APK file will shed some light on this.
