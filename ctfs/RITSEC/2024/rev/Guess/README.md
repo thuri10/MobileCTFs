@@ -1,5 +1,1 @@
-# Guess
-
-Mobile challenge from RITSEC 2024 (rev category).
-
-**Files:** `guess.apk` (5.4 MB)
+I was rummaging around some old files and found this badly made app (not mine by the way). Do you think you can uncover any hidden information hiding in when running it? You can download it here(guess.apk).
